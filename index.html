@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selector de Colores</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Selecciona el color con la cabeza</h1>
+        
+        <div class="color-picker">
+            <input type="color" id="colorPicker" value="#ff0000">
+        </div>
+        
+        <div class="color-display" id="colorDisplay"></div>
+        
+        <div class="color-formats">
+            <div class="format">
+                <h3>HEX</h3>
+                <div class="code" id="hexCode">#FF0000</div>
+                <button class="copy-btn" onclick="copyToClipboard('hexCode')">Copiar</button>
+            </div>
+            
+            <div class="format">
+                <h3>RGB</h3>
+                <div class="code" id="rgbCode">rgb(255, 0, 0)</div>
+                <button class="copy-btn" onclick="copyToClipboard('rgbCode')">Copiar</button>
+            </div>
+            
+            <div class="format">
+                <h3>Normalizado (0-1)</h3>
+                <div class="code" id="normalizedCode">(1.0, 0.0, 0.0)</div>
+                <button class="copy-btn" onclick="copyToClipboard('normalizedCode')">Copiar</button>
+            </div>
+            
+            <div class="format">
+                <h3>HSL</h3>
+                <div class="code" id="hslCode">hsl(0, 100%, 50%)</div>
+                <button class="copy-btn" onclick="copyToClipboard('hslCode')">Copiar</button>
+            </div>
+            
+            <div class="format">
+                <h3>HSV</h3>
+                <div class="code" id="hsvCode">hsv(0, 100%, 100%)</div>
+                <button class="copy-btn" onclick="copyToClipboard('hsvCode')">Copiar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
